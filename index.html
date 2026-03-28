@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Symptom Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1 class="main-heading">🚀 Innovators</h1>
+
+    <div class="container">
+        <h1 class="app-title">🩺 AI Symptom Checker</h1>
+        <p class="subtitle">Enter your symptoms and get instant prediction</p>
+
+        <form method="POST">
+            <input type="text" name="symptom" placeholder="e.g. fever, cough" required>
+            <button type="submit">Check Diagnosis</button>
+        </form>
+
+        {% if result %}
+        <div class="result-box">
+            <h2>Result</h2>
+            <p>{{ result }}</p>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>
